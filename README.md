@@ -17,6 +17,11 @@ beside their bed, the camera fades in with a short waking-up and getting-out mot
 It begins at mattress height looking down, sits upright, turns toward the side of
 the bed, and rises into the normal standing camera position.
 
+## Crafting
+
+Craft it with a Totem of Undying in the center, Ender Chests on the four cardinal
+sides, and Diamonds in the corners.
+
 ## Blockbench camera animations
 
 The mod includes a first-person camera animation API for future Blockbench clips.
@@ -39,11 +44,6 @@ Coordinates are local to the view (`+X` right, `+Y` up, `+Z` forward), while
 rotation keyframes map to pitch, yaw, and roll. Clips are optional and layer on
 top of the current procedural animations.
 
-## Crafting
-
-Craft it with a Totem of Undying in the center, Ender Chests on the four cardinal
-sides, and Diamonds in the corners.
-
 ## Building
 
 Requires Java 21.
@@ -52,4 +52,4 @@ Requires Java 21.
 ./gradlew build
 ```
 
-The built mod JAR will be placed in `build/libs`.
+On Windows, run `gradlew.bat build`. The built mod JAR is in `build/libs/`.
